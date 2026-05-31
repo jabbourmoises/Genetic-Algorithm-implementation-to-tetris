@@ -1,0 +1,74 @@
+your first example is quite an easy example, i think. it is easy because this sentence uses all ten
+most common words in english: 'i have to be a good student in that class in the room of that teacher.'
+
+icallourworldflatlandnotbecausewecallitsobuttomakeitsnatureclearertoyoumyhappyreaderswhoareprivilegedtol
+iveinspaceimagineavastsheetofpaperonwhichstraightlinestrianglessquarespentagonshexagonsandotherfiguresin
+steadofremainingfixedintheirplacesmovefreelyaboutonorinthesurfacebutwithoutthepowerofrisingaboveorsinkin
+gbelowitverymuchlikeshadowsonlyhardwithluminousedgesandyouwillthenhaveaprettycorrectnotionofmycountryand
+countrymenalasafewyearsagoishouldhavesaidmyuniversebutnowmymindhasbeenopenedtohigherviewsofthings
+
+cs unplugged is a collection of free learning activities that teach computer science through engaging
+games and puzzles that use cards, string, crayons and lots of running around. we originally developed
+this so that young students could dive head-first into computer science, experiencing the kinds of
+questions and challenges that computer scientists experience, but without having to learn programming
+first. the collection was originally intended as a resource for outreach and extension, but with the
+adoption of computing and computational thinking into many classrooms around the world, it is now widely
+used for teaching. the material has been used in many contexts outside the classroom as well, including
+science shows, talks for senior citizens, and special events. thanks to generous sponsorships we have
+been able to create associated resources such as the videos, which are intended to help teachers see how
+the activities work (please don't show them to your classes â€“ let them experience the activities
+themselves!). all of the activities that we provide are open source â€“ they are released under a creative
+commons attribution-sharealike licence, so you can copy, share and modify the material. for an
+explanation on the connections between cs unplugged and computational thinking skills, see our
+computational thinking and cs unplugged page. to view the team of contributors who work on this
+project, see our people page. for details on how to contact us, see our contact us page. for more
+information about the principles behind cs unplugged, see our principles page.
+
+before bill clinton, the only president to have been impeached was andrew johnson. he was acquitted by a
+single vote when a brave senator from kansas refused to yield from pressure to convict the president.
+had johnson been convicted, the speaker of the house would have become president since johnson had no
+vicepresident. incredibly, it was this same speaker who led the impeachment in the house of
+representatives. thus, had the senate convicted the president, this would have amounted to a political
+coup.
+
+given a strategy, it's often possible to improve the strategy by making random changes, testing the
+result of those changes, and keeping only the better outcomes. this is called hill climbing. this is
+relatively simple to code, but doesn't work in every situation - it can often get caught in a local
+maximum, a strategy that is not ideal but from which any single change is not an improvement on its own.
+genetic algorithms are a powerful tool for improving on the idea of hill climbing to optimize a solution
+in situations where all of the following are true: a strategy can be precisely quantified by a specific
+set of variables given certain numeric values. the outcome of the strategy can also be precisely
+quantified. there are interactions between the variables that make simple hill climbing inefficient or
+unlikely to succeed.
+
+the correct ranking of all of the star wars movies released so far is the empire strikes back, a new
+hope, the last zedi, return of the zedi, rogue one, solo, revenge of the sith, the force awakens, rise
+of the skywalker, the phantom menace, attack of the clones. the correct ranking of the three indiana
+zones movies is the last crusade, raiders of the lost ark, temple of doom. there is no fourth indiana
+zones movie, and anyone who tells you otherwise is a liar. zust tell them to turn around and walk away
+before they can bless you with any other incorrect opinions. anyway, so sayeth my friend bill, who
+happened to be online while i was making this assignment, when i asked him 'what would be a good secret
+message for my students to decode?' please take up any complaints with him.
+
+for a unique and surprisingly hard challenge, consider mating a long and fully readable series of words
+never using a single example of our well-loved english glyph which occurs second place in overall
+frequency. if i am genuine, i will say many, many seconds have passed while i have been here pondering
+mating such a wort. discovering you cracted my brainchild, here, in a smaller number of seconds would
+give me no surprise.
+
+as cryptography tasks go, you might actually call this a bit hard. as it turns out, i can go a long way
+without using any of that glyph that traditionally follows 'd' at all. isn't that surprising? i found
+this surprising, anyway! an author who also found this surprising, long ago, actually lost many months
+writing a book - a full fictional story - without that glyph at all. amazing, right?
+
+i have encoded this message, and encoded it well, for it contains the secret of the universe! no
+really, it does! you don't believe me? why would you not believe that this perfectly cromulent secret
+text contains the be all, end all, grandest secret of all the cosmos? now i feel disrespected! have
+you discovered your own better ultimate truth of everything? i didn't think so. so why are you getting
+all uppity at me? honestly. no one has any manners these days. ...what's that? you want me to tell
+you the secret? not after this kind of disrespect! goodness gracious me. back when i was a youth i
+was not so callous. when someone well respected and important told me that they had something worth
+telling me, i just listened! i didn't doubt them! so rude, honestly. just unacceptable.
+
+
+
